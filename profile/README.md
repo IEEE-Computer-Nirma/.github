@@ -113,6 +113,7 @@ Our technical community works on projects that provide practical experience in s
 | Position | Name |
 |----------|------|
 | **Creatives & Documentation** | Vishwa Ghori |
+| **Creatives & Documentation** | Keya Jeni |
 
 ### Marketing & Sponsorship
 
